@@ -4,9 +4,16 @@ Google Java Convention 을 적용하여 코드를 작성했습니다.
 
 ## Commit Convention
 
+> [type] : [short summary] (#issueNumber)
+>
+> [blank line]
+>
+> [body]
+
+
 type 은 소문자로 통일합니다.
 |type|의미|비고|
-|------|---|---|
+|:------:|:---:|:---:|
 |feat|새로운 기능 추가||
 |fix|버그 수정|기능이 정상적으로 동작하지 않는 경우|
 |docs|문서 수정||
