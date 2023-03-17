@@ -318,6 +318,33 @@
 }
 ```
 
+## 공연 글 삭제
+* URL
+
+   `/api/v1/performances/{performId}`
+
+* Method
+  
+   `DELETE` 
+  
+* Path Variable
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|performId|공연 글의 고유Id|Required|X|Integer|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+    "status": 200,
+    "message": "공연 삭제 성공"
+}
+```
+
+
 ## 공연 팀 이름 검색
 * URL
 
