@@ -1775,4 +1775,195 @@
     ]
 }          
 ```
+# 📚 멤버 관련 API
+
+## 구글 연동 로그인을 통한 회원가입
+* URL
+
+   `/api/v1/member/oauth/google/login`
+
+* Method
+  
+   `GET` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|google-token|구글 서비스로부터 발급받은 Token|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "data": {
+    "email": "string",
+    "id": 0,
+    "imgUrl": "string",
+    "name": "string",
+    "profile": {
+      "careerStartDate": "2023-03-17",
+      "description": "string",
+      "genres": [
+        "string"
+      ],
+      "id": 0,
+      "imgUrl": "string",
+      "location": "string",
+      "name": "string",
+      "openChatUrl": "string",
+      "portfolio": {
+        "instagram": "string",
+        "tiktok": "string",
+        "youtube": "string"
+      },
+      "type": "string"
+    },
+    "role": "string",
+    "signUp": true
+  },
+  "message": "string",
+  "status": 0
+}       
+```
+
+## 본인 정보 조회
+* URL
+
+   `/api/v1/member/info`
+
+* Method
+  
+   `GET` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "data": {
+    "email": "string",
+    "id": 0,
+    "imgUrl": "string",
+    "name": "string",
+    "profile": {
+      "careerStartDate": "2023-03-17",
+      "description": "string",
+      "genres": [
+        "string"
+      ],
+      "id": 0,
+      "imgUrl": "string",
+      "location": "string",
+      "name": "string",
+      "openChatUrl": "string",
+      "portfolio": {
+        "instagram": "string",
+        "tiktok": "string",
+        "youtube": "string"
+      },
+      "type": "string"
+    },
+    "role": "string",
+    "signUp": true
+  },
+  "message": "string",
+  "status": 0
+}        
+```
+
+## 회원 탈퇴
+* URL
+
+   `/api/v1/member`
+
+* Method
+  
+   `DELETE` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "message": "string",
+  "status": 0
+}       
+```
+## 로그아웃
+* URL
+
+   `/api/v1/member/logout`
+
+* Method
+  
+   `GET` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "message": "string",
+  "status": 0
+}       
+```
+
+# 📚 JWT 토큰 재발급 API
+
+## JWT 토큰 재발급
+* URL
+
+   `/api/v1/oauth/jwt/refresh`
+
+* Method
+  
+   `GET` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "message": "string",
+  "status": 0
+}       
+```
+# 📚 S3 관련 API
+
+## 이벤트 이미지 등록
+
+
+## 공연 이미지 등록
+## 프로필 이미지 등록
 
