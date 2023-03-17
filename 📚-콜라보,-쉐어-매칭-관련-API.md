@@ -36,6 +36,31 @@
 ```
 
 ## 이벤트 지원 취소
+* URL
+
+   `/api/v1/events/{eventId}/cancel-apply`
+
+* Method
+  
+   `DELETE` 
+  
+* Path Variable
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|eventId|이벤트 글의 고유Id|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+    "status": 200,
+    "message": "이벤트 신청 취소 성공"
+}
+```
+
 ## 이벤트 신청자 리스트 조회
 * URL
 
