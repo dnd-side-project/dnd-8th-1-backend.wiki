@@ -1974,7 +1974,7 @@
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
 
 * Form Data(File)
 
@@ -2009,7 +2009,7 @@
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
 
 * Form Data(File)
 
@@ -2044,7 +2044,7 @@
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
 
 * Form Data(File)
 
