@@ -347,7 +347,7 @@
             {
                 "id": 33,
                 "title": "3월 24일 홍대에서 공연합니다",
-                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/performance/5fff305a-5623-4e7e-b61c-947bd107285e.jpg",
+                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
                 "startDate": "2023-03-24T00:29:00",
                 "genres": [
                     "커버댄스",
@@ -357,13 +357,13 @@
                 "profile": {
                     "id": 13,
                     "name": "1MILLION",
-                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                    "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
                 }
             },
             {
                 "id": 34,
                 "title": "3월 23일날 공연합니다",
-                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/performance/403d5e43-99bb-491d-94fa-6d6834be3f56.jpg",
+                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
                 "startDate": "2023-03-23T00:00:00",
                 "genres": [
                     "힙합"
@@ -372,7 +372,7 @@
                 "profile": {
                     "id": 13,
                     "name": "1MILLION",
-                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                    "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
                 }
             }
         ],
@@ -391,7 +391,7 @@
                 "profile": {
                     "id": 13,
                     "name": "1MILLION",
-                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                    "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
                 }
             },
             {
@@ -407,7 +407,7 @@
                 "profile": {
                     "id": 13,
                     "name": "1MILLION",
-                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                    "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
                 }
             }
         ]
