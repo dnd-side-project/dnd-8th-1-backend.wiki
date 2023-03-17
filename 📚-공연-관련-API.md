@@ -326,20 +326,13 @@
 * Method
   
    `GET` 
-  
-* **Request**
 
-   `content-Type : application/json`
+* Query String
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
+|team|공연 주최자 이름 ex)'팀1' 검색, '팀1'이 주최자인 공연 정보가 나옵니다.|Required|X|String|
 
-```JSON
-{			
-      "eventId": "이벤트 글 Id", 
-}
-```
 
 * **Success Response:**
   * **Code:** 200 <br />
@@ -348,6 +341,76 @@
 ```JSON
 {
     "status": 200,
-    "message": "해당 이벤트를 조기 마감하였습니다."
+    "message": "팀 이름으로 공연 조회 성공",
+    "data": {
+        "comming": [
+            {
+                "id": 33,
+                "title": "3월 24일 홍대에서 공연합니다",
+                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/performance/5fff305a-5623-4e7e-b61c-947bd107285e.jpg",
+                "startDate": "2023-03-24T00:29:00",
+                "genres": [
+                    "커버댄스",
+                    "힙합"
+                ],
+                "location": "서울",
+                "profile": {
+                    "id": 13,
+                    "name": "1MILLION",
+                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                }
+            },
+            {
+                "id": 34,
+                "title": "3월 23일날 공연합니다",
+                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/performance/403d5e43-99bb-491d-94fa-6d6834be3f56.jpg",
+                "startDate": "2023-03-23T00:00:00",
+                "genres": [
+                    "힙합"
+                ],
+                "location": "부산",
+                "profile": {
+                    "id": 13,
+                    "name": "1MILLION",
+                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                }
+            }
+        ],
+        "ended": [
+            {
+                "id": 35,
+                "title": "공연제목",
+                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
+                "startDate": "2023-02-15T19:03:45",
+                "genres": [
+                    "걸스힙합",
+                    "왁킹",
+                    "팝핀"
+                ],
+                "location": "공연지역",
+                "profile": {
+                    "id": 13,
+                    "name": "1MILLION",
+                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                }
+            },
+            {
+                "id": 36,
+                "title": "공연제목",
+                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
+                "startDate": "2023-02-15T19:03:45",
+                "genres": [
+                    "힙합",
+                    "발레"
+                ],
+                "location": "공연지역",
+                "profile": {
+                    "id": 13,
+                    "name": "1MILLION",
+                    "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+                }
+            }
+        ]
+    }
 }
 ```
