@@ -34,4 +34,46 @@
 
 ## 이벤트 지원 취소
 ## 이벤트 신청자 리스트 조회
+* URL
+
+   `/api/v1/events/{eventId}/applicants`
+
+* Method
+  
+   `GET` 
+  
+* **Success Response:**
+  * **Code:** 201 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+    "status": 200,
+    "message": "신청자 리스트 조회 성공",
+    "data": [
+        {
+            "profile": {
+                "id": 13,
+                "name": "1MILLION",
+                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg",
+                "description": "저는 춤을 사랑하며, 제 인생의 동반자입니다.\n\n누구나 즐길 수 있는 음악 위에 춤추는걸 좋아합니다.",
+                "openChatUrl": "https://open.kakao.com/o/dsfsa232",
+                "location": "부산"
+            },
+            "matched": false
+        },
+        {
+            "profile": {
+                "id": 2,
+                "name": "무지개고양이",
+                "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/4618a4e2-004e-43dc-b2b8-3ff97ac58d8d.png",
+                "description": "어서와냥! 우리 무지개 고양이 팀을 소개할게냥!\n\n우리 팀은 전통있는 스트릿 댄스팀으로서, 우리 멤버들은 다양한 스타일의 댄스를 춤추는 전문가들이다냥. 우리는 댄스를 통해 다양한 감정과 메시지를 전달하며, 관객들을 매료시키는 것을 목표로 노력하고 있다냥! \n\n우리 팀의 특징은 고양이들로 구성되어 있다는 것이다냥. 우리 고양이 멤버들은 우아하면서도 경쾌한 춤을 추며, 관객들의 눈길을 끌어내고 있다냥.",
+                "openChatUrl": "https://open.kakao.com/o/gv6J6O7e",
+                "location": "부산"
+            },
+            "matched": true
+        }
+    ]
+}
+```
 ## 이벤트 지원자 요청 수락
