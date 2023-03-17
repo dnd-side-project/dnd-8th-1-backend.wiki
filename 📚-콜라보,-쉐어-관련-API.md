@@ -13,8 +13,8 @@
 |:---:|:---:|:---:|:---:|:---:|
 |location|지역이름 ex)서울, 부산, 광주|Optional|X|String|
 |type|콜라보 or 쉐어|Optional|X|String|
-|page|0부터 시작|Optional|O|int|
-|size|페이지네이션 사이즈|Optional|20|int|
+|page|0부터 시작|Optional|O|Integer|
+|size|페이지네이션 사이즈|Optional|20|Integer|
 
 * **Success Response:**
   * **Code:** 200 <br />
