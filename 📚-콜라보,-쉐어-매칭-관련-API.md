@@ -6,14 +6,17 @@
 * Method
   
    `POST` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
   
 * **Request**
 
    `content-Type : application/json`
-
-|Parameter|Description|Required or Optional|Default Value|Type|
-|:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
 
 ```JSON
 {					
@@ -41,6 +44,12 @@
 * Method
   
    `GET` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
   
 * **Success Response:**
   * **Code:** 201 <br />
