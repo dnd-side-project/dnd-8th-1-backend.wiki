@@ -44,6 +44,12 @@
   
    `DELETE` 
   
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
 * Path Variable
 
 |Parameter|Description|Required or Optional|Default Value|Type|
