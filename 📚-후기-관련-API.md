@@ -255,7 +255,7 @@
 }
 ```
 
-## 최근 등록된 후기 랜덤 6개 조회
+## 최근 등록된 후기 6개 조회
 * URL
 
    `/api/v1/performances/recent/reviews`
@@ -360,66 +360,6 @@
             "performance": {
                 "id": 1008,
                 "title": "재치있는 무대로 준비했습니다!",
-                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-            }
-        },
-        {
-            "reviewId": 1002,
-            "content": "이번 공연에서는 댄스 뿐 아니라 노래도 함께 부르는 장면들이 많아서 더욱 즐거웠어요! 또한 무대 연출과 조명, 음향까지 완벽하게 구성돼서 몰입도 높게 즐길 수 있었습니다.",
-            "hasProfile": true,
-            "createdDate": "2023-03-04T02:03:11",
-            "writer": {
-                "id": 1001,
-                "name": "HANWA"
-            },
-            "performance": {
-                "id": 1001,
-                "title": "Beenzino The Tour : with Rachica",
-                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-            }
-        },
-        {
-            "reviewId": 1001,
-            "content": "항상 멋진 댄스 퍼포먼스를 보여주는데, 이번 라이브 공연에서도 댄서들의 에너지와 열정이 넘쳤습니다! 무대 위에서 표현하는 감정과 실력, 그리고 팀워크까지 모두 완벽해서 너무 인상 깊었습니다.",
-            "hasProfile": true,
-            "createdDate": "2023-03-03T02:01:40",
-            "writer": {
-                "id": 1002,
-                "name": "SSAMBA"
-            },
-            "performance": {
-                "id": 1001,
-                "title": "Beenzino The Tour : with Rachica",
-                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-            }
-        },
-        {
-            "reviewId": 1006,
-            "content": "지금까지 봤던 댄스는 차원이 다른 댄스였다!! 사랑해요~",
-            "hasProfile": true,
-            "createdDate": "2023-03-02T05:03:41",
-            "writer": {
-                "id": 1003,
-                "name": "DORIS"
-            },
-            "performance": {
-                "id": 1009,
-                "title": "꽃 같은 아름다움을 선사하는 공연!",
-                "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-            }
-        },
-        {
-            "reviewId": 1003,
-            "content": "댄서들의 힙합 댄스는 정말 멋있고 힘차게 보여서 끝까지 집중해서 관람했습니다. 또한 각각의 댄서들이 팀워크를 통해 하나로 통합되어서 쇼를 완성하는 모습이 인상적이었습니다.",
-            "hasProfile": true,
-            "createdDate": "2023-03-02T02:03:41",
-            "writer": {
-                "id": 1003,
-                "name": "DORIS"
-            },
-            "performance": {
-                "id": 1001,
-                "title": "Beenzino The Tour : with Rachica",
                 "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
             }
         }
