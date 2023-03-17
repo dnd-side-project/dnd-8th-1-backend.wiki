@@ -1962,8 +1962,108 @@
 # 📚 S3 관련 API
 
 ## 이벤트 이미지 등록
+* URL
 
+   `/api/v1/events/image`
+
+* Method
+  
+   `POST` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+
+* Form Data(File)
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|img|jpg, jpeg, png 형식의 파일만 업로드할 수 있습니다.|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "data": {
+    "imgUrl": "string"
+  },
+  "message": "string",
+  "status": 0
+}      
+```
 
 ## 공연 이미지 등록
+* URL
+
+   `/api/v1/performances/image`
+
+* Method
+  
+   `POST` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+
+* Form Data(File)
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|img|jpg, jpeg, png 형식의 파일만 업로드할 수 있습니다.|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "data": {
+    "imgUrl": "string"
+  },
+  "message": "string",
+  "status": 0
+}      
+```
+
 ## 프로필 이미지 등록
+* URL
+
+   `/api/v1/profiles/image`
+
+* Method
+  
+   `POST` 
+  
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|refreshToken|refresh token 을 cookie 에 'refreshToken' key 로 갖는 value 로 받는다.|Required|X|String|
+
+* Form Data(File)
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|img|jpg, jpeg, png 형식의 파일만 업로드할 수 있습니다.|Required|X|String|
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+  "data": {
+    "imgUrl": "string"
+  },
+  "message": "string",
+  "status": 0
+}      
+```
+
 
