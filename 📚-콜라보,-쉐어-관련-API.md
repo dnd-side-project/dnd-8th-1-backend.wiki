@@ -102,14 +102,16 @@
 * Method
   
    `POST` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
   
 * **Request**
 
    `content-Type : application/json`
-
-|Parameter|Description|Required or Optional|Default Value|Type|
-|:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
 
 ```JSON
 {			
@@ -162,13 +164,15 @@
   
    `PATCH` 
 
-* **Request**
-
-   `content-Type : application/json`
+* Header Parameter
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Request**
+
+   `content-Type : application/json`
 
 ```JSON
 {			
@@ -264,6 +268,12 @@
 * Method
   
    `DELETE` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
   
 * Path Variable
 
@@ -291,13 +301,15 @@
   
    `PATCH` 
   
-* **Request**
-
-   `content-Type : application/json`
+* Header Parameter
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Request**
+
+   `content-Type : application/json`
 
 ```JSON
 {			
