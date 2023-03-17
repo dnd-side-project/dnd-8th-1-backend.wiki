@@ -66,6 +66,12 @@
   
    `GET`
 
+* Path Variable
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|memberId|프로필을 가지는 member의 고유 Id|Required|X|Integer|
+
 * **Success Response:**
   * **Code:** 201 <br />
   *  **Response Body:** 
@@ -103,58 +109,66 @@
 ## 프로필 등록
 * URL
 
-   `/api/v1/events`
+   `/api/v1/profiles`
 
 * Method
   
-   `PATCH` 
+   `POST` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
 
 * **Request**
 
    `content-Type : application/json`
 
-|Parameter|Description|Required or Optional|Default Value|Type|
-|:---:|:---:|:---:|:---:|:---:|
-|Header parameter|authorization|Required|X|String|
-
 ```JSON
-{			
-      "id": "이벤트 글 Id", 
-      "title": "저희 팀과 함께해요!", 
-      "location": "부산", 
-      "type": "콜라보", 
-      "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg", 
-      "recruitType": "댄스팀",  
-      "description":"상세정보", 
-      "recruitCount": 4 ,
-      "deadline": "2023-02-15T19:03:45"
+{					
+	"name": "랄랄", 
+	"location": "부산", 
+	"type": "댄서", 
+	"imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg", 
+        "genres": ["발레", "힙합"],
+	"description":"저는 춤을 사랑하며, 제 인생의 동반자입니다. 누구나 즐길 수 있는 음악 위에 춤추는걸 좋아합니다.", 
+	"openChatUrl": "lsh8155@naver.com",
+        "portfolio": {
+           "youtube": null,
+           "tiktok": null,
+           "instagram": null
+        },
+	"careerStartDate": "2023-02-15"
 }
 ```
 
 * **Success Response:**
-  * **Code:** 200 <br />
+  * **Code:** 201 <br />
   *  **Response Body:** 
 
 ```JSON
 {
-    "status": 200,
-    "message": "이벤트 수정 성공",
+    "status": 201,
+    "message": "프로필 등록 성공",
     "data": {
-        "id": 38,
-        "profile": {
-            "id": 13,
-            "name": "1MILLION",
-            "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-        },
-        "type": "콜라보",
-        "title": "우리 팀에 올래?",
-        "recruitType": "댄스팀",
-        "recruitCount": 4,
-        "deadline": "2023-02-15T19:03:45",
-        "location": "부산",
-        "description": "상세정보",
+        "id": 13,
+        "type": "댄서",
+        "name": "랄랄",
         "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
-        "applied": false
+        "location": "부산",
+        "genres": [
+            "힙합",
+            "발레"
+        ],
+        "careerStartDate": "2023-02-15",
+        "description": "저는 춤을 사랑하며, 제 인생의 동반자입니다. 누구나 즐길 수 있는 음악 위에 춤추는걸 좋아합니다.",
+        "openChatUrl": "lsh8155@naver.com",
+        "portfolio": {
+            "youtube": null,
+            "instagram": null,
+            "tiktok": null
+        }
     }
 }
 ```
@@ -162,17 +176,40 @@
 ## 프로필 수정
 * URL
 
-   `/api/v1/events/{eventId}`
+   `/api/v1/profiles`
 
 * Method
   
-   `GET` 
+   `PATCH` 
   
-* Path Variable
+* Header Parameter
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|eventId|이벤트 글의 고유Id|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* **Request**
+
+   `content-Type : application/json`
+
+```JSON
+{					
+    "id": 13,
+    "name": "soso", 
+    "location": "부산", 
+    "type": "댄스팀", 
+    "imgUrl": "lsh815@naver.com", 
+    "genres": ["왁킹", "힙합"],
+    "description": "저는 춤을 사랑하며, 제 인생의 동반자입니다. 누구나 즐길 수 있는 음악 위에 춤추는걸 좋아합니다.", 
+    "openChatUrl": "lsh81ft55@naverffff.com",
+    "portfolio": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+    },
+    "careerStartDate": "2023-02-15"
+}
+```
 
 * **Success Response:**
   * **Code:** 200 <br />
@@ -181,23 +218,25 @@
 ```JSON
 {
     "status": 200,
-    "message": "이벤트 상세 조회 성공",
+    "message": "프로필 수정 성공",
     "data": {
-        "id": 38,
-        "profile": {
-            "id": 13,
-            "name": "1MILLION",
-            "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
-        },
-        "type": "콜라보",
-        "title": "우리 팀에 올래?",
-        "recruitType": "댄스팀",
-        "recruitCount": 4,
-        "deadline": "2023-02-15T19:03:45",
+        "id": 13,
+        "type": "댄스팀",
+        "name": "soso",
+        "imgUrl": "lsh815@naver.com",
         "location": "부산",
-        "description": "상세정보",
-        "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg",
-        "applied": false
+        "genres": [
+            "왁킹",
+            "힙합"
+        ],
+        "careerStartDate": "2023-02-15",
+        "description": "저는 춤을 사랑하며, 제 인생의 동반자입니다. 누구나 즐길 수 있는 음악 위에 춤추는걸 좋아합니다.",
+        "openChatUrl": "lsh81ft55@naverffff.com",
+        "portfolio": {
+            "youtube": null,
+            "instagram": null,
+            "tiktok": null
+        }
     }
 }
 ```
@@ -206,17 +245,17 @@
 ## 프로필 삭제
 * URL
 
-   `/api/v1/events/{eventId}`
+   `/api/v1/profiles`
 
 * Method
   
    `DELETE` 
-  
-* Path Variable
+
+* Header Parameter
 
 |Parameter|Description|Required or Optional|Default Value|Type|
 |:---:|:---:|:---:|:---:|:---:|
-|eventId|이벤트 글의 고유Id|Required|X|String|
+|authorization|서버에서 발급한 access Token|Required|X|String|
 
 * **Success Response:**
   * **Code:** 200 <br />
@@ -225,6 +264,6 @@
 ```JSON
 {
     "status": 200,
-    "message": "이벤트 삭제 성공"
+    "message": "프로필 삭제 성공"
 }
 ```
