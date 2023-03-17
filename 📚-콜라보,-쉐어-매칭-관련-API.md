@@ -117,3 +117,47 @@
 }
 ```
 ## 이벤트 지원자 요청 수락
+* URL
+
+   `/api/v1/events/{eventId}/accept`
+
+* Method
+  
+   `PATCH` 
+
+* Header Parameter
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|authorization|서버에서 발급한 access Token|Required|X|String|
+
+* Path Variable
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|eventId|이벤트 글의 고유Id|Required|X|String|
+
+* **Request**
+
+   `content-Type : application/json`
+
+|Parameter|Description|Required or Optional|Default Value|Type|
+|:---:|:---:|:---:|:---:|:---:|
+|memberId|지원자의 멤버 고유 Id|Required|X|Integer|
+
+```JSON
+{
+    "memberId" :13
+}
+```
+
+* **Success Response:**
+  * **Code:** 200 <br />
+  *  **Response Body:** 
+
+```JSON
+{
+    "status": 200,
+    "message": "신청자 수락 성공"
+}
+```
