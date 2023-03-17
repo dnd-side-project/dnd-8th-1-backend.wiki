@@ -139,7 +139,7 @@
         "profile": {
             "id": 13,
             "name": "1MILLION",
-            "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+            "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
         },
         "type": "콜라보",
         "title": "저희 팀과 함께해요!",
@@ -200,7 +200,7 @@
         "profile": {
             "id": 13,
             "name": "1MILLION",
-            "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+            "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
         },
         "type": "콜라보",
         "title": "우리 팀에 올래?",
@@ -244,7 +244,7 @@
         "profile": {
             "id": 13,
             "name": "1MILLION",
-            "imgUrl": "https://aws-image-upload-s3-bucket.s3.ap-northeast-2.amazonaws.com/profile/06f02b4b-85ae-497e-b581-b35434ca5033.jpg"
+            "imgUrl": "https://www.culture.go.kr/upload/rdf/22/07/show_2022071814552019267.jpg"
         },
         "type": "콜라보",
         "title": "우리 팀에 올래?",
